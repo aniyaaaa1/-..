@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Plus Jakarta Sans", "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-serif: "Fraunces", "Pretendard Variable", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  color: #0f172a;
+  background-color: #0f172a;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.diary-lined-paper {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 31px,
+    var(--diary-line-color, #94a3b861) 31px,
+    var(--diary-line-color, #94a3b861) 32px
+  );
+  background-position: 0 4px;
+  line-height: 32px;
+}
+
+@keyframes rain-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(-12vh) rotate(12deg);
+  }
+  15% {
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-48px, 112vh) rotate(12deg);
+  }
+}
+
+@keyframes snow-drift {
+  0% {
+    opacity: 0;
+    transform: translateY(-10vh);
+  }
+  20% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(32px, 110vh);
+  }
+}
+
+@keyframes cloud-glide {
+  0%,
+  100% {
+    transform: translate(-2%);
+  }
+  50% {
+    transform: translate(2%);
+  }
+}
+
+.animate-rain-drop {
+  animation: linear infinite rain-fall;
+}
+
+.animate-snow-flake {
+  animation: linear infinite snow-drift;
+}
+
+.animate-cloud-glide {
+  animation: 22s ease-in-out infinite cloud-glide;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rain-drop,
+  .animate-snow-flake,
+  .animate-cloud-glide {
+    animation: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b859;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b88c;
+}

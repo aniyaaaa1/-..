@@ -1,0 +1,6 @@
+{
+  "name": "Weather & Music",
+  "description": "실시간 위치와 날씨를 분석해 그날의 분위기에 어울리는 음악을 추천하고, 플레이리스트와 감성 다이어리를 함께 기록하는 웹 애플리케이션입니다.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
